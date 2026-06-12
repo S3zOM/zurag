@@ -355,10 +355,9 @@ export default function Home() {
               </div>
             )}
           </div>
-          <p className="hero-school-name">Click logo to upload</p>
         </div>
 
-        <p className="hero-year">Class of 2024 – 2025</p>
+        <p className="hero-year">Class of 2025 – 2026</p>
         <h1 className="hero-title">
           Our <em>Class</em>
           <br /> Album
@@ -477,7 +476,7 @@ export default function Home() {
         <p className="ft-title">Class Album</p>
         <p className="ft-sub">Every picture tells our story</p>
         <div className="ft-divider" />
-        <span className="ft-year">Class of 2024 – 2025</span>
+        <span className="ft-year">Class of 2025 – 2026</span>
       </footer>
 
       <div className={`lightbox${lightboxOpen ? " active" : ""}`} id="lightbox" onClick={(event) => { if (event.target === event.currentTarget) setLightboxOpen(false); }}>
